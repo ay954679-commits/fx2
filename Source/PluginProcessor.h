@@ -51,6 +51,7 @@ public:
 private:
     static constexpr int maxBusChannels = 32;
 
+    static BusesProperties make32LineByLineInOutBuses();
     static juce::AudioProcessorValueTreeState::ParameterLayout createParameterLayout();
     static float safeClamp(float x) noexcept { return juce::jlimit(-1.0f, 1.0f, x); }
 
