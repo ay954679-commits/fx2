@@ -1,8 +1,7 @@
 #include "PluginProcessor.h"
 #include "PluginEditor.h"
 
-// 32 separate mono input buses (In 1 .. In 32) + 32 separate mono output buses (Out 1 .. Out 32)
-static juce::AudioProcessor::BusesProperties make32LineByLineInOutBuses()
+juce::AudioProcessor::BusesProperties AeroSphere32OutAzimuthFXProcessor::make32LineByLineInOutBuses()
 {
     juce::AudioProcessor::BusesProperties props;
     for (int i = 0; i < 32; ++i)
